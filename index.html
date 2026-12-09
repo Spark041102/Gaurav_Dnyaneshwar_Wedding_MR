@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <title>चि. गौरव व चि. सौ. का. ज्ञानेश्वरी — शुभविवाह सोहळा | २१ फेब्रुवारी २०२७</title>
+  <meta name="description" content="जगताप आणि धकटोडे परिवारातर्फे गौरव व ज्ञानेश्वरी यांच्या शुभविवाह सोहळ्याचे सस्नेह निमंत्रण — १९ ते २१ फेब्रुवारी २०२७.">
+  <meta name="theme-color" content="#531D28">
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="./">
+  <meta property="og:title" content="चि. गौरव व चि. सौ. का. ज्ञानेश्वरी — शुभविवाह सोहळा">
+  <meta property="og:description" content="एक विशेष लग्नपत्रिका तुमची वाट पाहत आहे! श्री लॉन्स, अमरपूर, ता. शेवगाव, जि. अहिल्यानगर येथे गौरव व ज्ञानेश्वरी यांच्या शुभविवाह सोहळ्यास आपली स्नेहपूर्ण उपस्थिती प्रार्थनीय आहे.">
+  <meta property="og:image" content="assets1/opengraph-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="mr_IN">
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="./">
+  <meta name="twitter:title" content="चि. गौरव व चि. सौ. का. ज्ञानेश्वरी — शुभविवाह सोहळा">
+  <meta name="twitter:description" content="एक विशेष लग्नपत्रिका तुमची वाट पाहत आहे! श्री लॉन्स, अमरपूर, ता. शेवगाव, जि. अहिल्यानगर येथे गौरव व ज्ञानेश्वरी यांच्या शुभविवाह सोहळ्यास आपली स्नेहपूर्ण उपस्थिती प्रार्थनीय आहे.">
+  <meta name="twitter:image" content="assets1/opengraph-image.jpg">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets1/favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets1/favicon-16x16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets1/apple-icon.png?v=2">
+  <link rel="shortcut icon" href="favicon.ico?v=2">
+
+  <!-- Google Fonts Preconnect & Marathi Devanagari Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700&family=Rozha+One&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Multi-colored Floating Petals Canvas (Marigold, Jasmine, Rose) -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Background Music Audio -->
+  <audio id="wedding-audio" loop preload="auto" playsinline src="assets1/vaaroon.m4a"></audio>
+
+  <!-- Fixed Viewport Framing Embellishments (Symmetrical Luxury Borders & Lanterns) -->
+  <div class="fixed-scene-frame" aria-hidden="true">
+    <!-- Top-Left Hanging Brass Candle Lantern with Jasmine Flowers -->
+    <div class="frame-decor lantern-decor lantern-decor-left">
+      <img src="assets1/image-d98rhd.jpg" alt="" class="decor-img lantern-img" onerror="this.style.display='none'">
+    </div>
+
+    <!-- Top-Right Hanging Brass Candle Lantern with Jasmine Flowers (Symmetrical Balance) -->
+    <div class="frame-decor lantern-decor lantern-decor-right">
+      <img src="assets1/image-f03oed.jpg" alt="" class="decor-img lantern-img lantern-img-right" onerror="this.src='assets1/image-d98rhd.jpg'">
+    </div>
+
+    <!-- Bottom Palace Balcony Balustrade Overlooking Misty Mountains -->
+    <div class="frame-decor balcony-decor">
+      <img src="assets1/image-17jqow.jpg" alt="" class="decor-img balcony-img" onerror="this.style.display='none'">
+    </div>
+
+    <!-- Ornate Double Border Framing -->
+    <div class="frame-outer-border"></div>
+  </div>
+
+  <!-- Sound Equalizer Pill Button (Fixed Bottom-Right, active after card opens) -->
+  <button id="music-toggle" class="music-equalizer-pill" aria-label="मंगल संगीत सुरू किंवा बंद करा" title="संगीत सुरू / बंद करा">
+    <span class="equalizer-bars" aria-hidden="true">
+      <span class="bar bar-1"></span>
+      <span class="bar bar-2"></span>
+      <span class="bar bar-3"></span>
+      <span class="bar bar-4"></span>
+    </span>
+  </button>
+
+  <!-- Initial "Scroll to see more ∨" Pill Button (Fixed Bottom-Center) -->
+  <a href="#scratch-section" id="scroll-prompt-btn" class="scroll-prompt-pill" aria-label="पुढे पाहण्यासाठी स्क्रोल करा">
+    <span>पुढे पाहण्यासाठी स्क्रोल करा</span>
+    <span class="scroll-arrow" aria-hidden="true">∨</span>
+  </a>
+
+  <!-- Tap-To-Open Royal Envelope Overlay (3D Flap Unfolding & Physical Card Extraction) -->
+  <section id="envelope-overlay" class="envelope-overlay" aria-label="मंगल विवाह पत्रिका">
+    <div class="envelope-scene">
+      <div class="envelope-card-base" id="envelope-card-base">
+
+        <!-- 1. Pocket Interior / Back Wall -->
+        <div class="envelope-pocket-back" aria-hidden="true"></div>
+
+        <!-- 2. Sliding Invitation Card Insert (Tucked inside, physically slides UP on open) -->
+        <div class="envelope-card-insert" id="envelope-card-insert" aria-hidden="true">
+          <div class="insert-diya">🪔</div>
+          <div class="insert-shloka">॥ श्री गणेशाय नमः ॥</div>
+          <div class="insert-sub">परिवाराच्या स्नेहपूर्ण शुभाशीर्वादासह</div>
+          <h3 class="insert-title" lang="sa">शुभविवाह</h3>
+          <p class="insert-ceremony">मंगल सोहळा</p>
+          <div class="insert-names" lang="sa">
+            <span class="insert-name-line">गौरव</span>
+            <span class="insert-amp-text">व</span>
+            <span class="insert-name-line">ज्ञानेश्वरी</span>
+          </div>
+          <div class="insert-parents-preview">
+            <div class="insert-parent-box">
+              <span class="insert-p-name">गौरव जगताप</span>
+              <span class="insert-p-rel">सौ. सुवर्णा व श्री. कैलास जगताप यांचे चिरंजीव</span>
+            </div>
+            <div class="insert-amp-badge">व</div>
+            <div class="insert-parent-box">
+              <span class="insert-p-name">ज्ञानेश्वरी धकटोडे</span>
+              <span class="insert-p-rel">सौ. संगीता व श्री. तुकाराम धकटोडे यांची सुकन्या</span>
+            </div>
+          </div>
+
+          <!-- Elegant Ceremony Highlights & Venue Filling the Card -->
+          <div class="insert-gold-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-gem">✦</span>
+            <span class="divider-line"></span>
+          </div>
+          <div class="insert-details-preview">
+            <div class="insert-detail-item">
+              <span class="insert-detail-icon">📅</span>
+              <span class="insert-detail-text">रविवार, २१ फेब्रुवारी २०२७ · दुपारी १:३० वा.</span>
+            </div>
+            <div class="insert-detail-item">
+              <span class="insert-detail-icon">📍</span>
+              <span class="insert-detail-text">श्री लॉन्स, अमरपूर</span>
+            </div>
+          </div>
+          <p class="insert-footer-blessing">✨ या मंगल सोहळ्यास आपली स्नेहपूर्ण उपस्थिती प्रार्थनीय आहे ✨</p>
+        </div>
+
+        <!-- 3. Envelope Pocket Front (Covers lower portion of card until extracted) -->
+        <div class="envelope-pocket-front">
+          <!-- Top Announcement Text -->
+          <p class="envelope-pretitle">एक विशेष मंगल निमंत्रण</p>
+          
+          <!-- Script Couple Names on Cover (Stacked 3-Line Elegance) -->
+          <h2 class="envelope-couple-script" lang="sa">
+            <span class="name-line">गौरव</span>
+            <span class="script-amp">व</span>
+            <span class="name-line">ज्ञानेश्वरी</span>
+          </h2>
+
+          <!-- Left & Right Gold Chameli Flowers -->
+          <div class="envelope-flower-left" aria-hidden="true"></div>
+          <div class="envelope-flower-right" aria-hidden="true"></div>
+        </div>
+
+        <!-- 4. 3D Flipping Envelope Flap -->
+        <div id="envelope-flap" class="envelope-flap">
+          <div class="flap-face flap-outside">
+            <div class="flap-chameli-border"></div>
+          </div>
+          <div class="flap-face flap-inside"></div>
+
+          <!-- Gold Wax Seal Button with Monogram (Positioned at flap apex) -->
+          <button id="seal-button" class="seal-button" aria-label="लग्नपत्रिका उघडण्यासाठी मुद्रेवर स्पर्श करा">
+            <span class="seal-halo-glow" aria-hidden="true"></span>
+            <div class="wax-seal-badge">
+              <span class="seal-monogram-text" lang="sa">गौ·ज्ञा</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Prompt Pill Button -->
+        <div class="envelope-prompt-pill" id="seal-prompt-pill">
+          <span class="prompt-hand" aria-hidden="true">👆</span> उघडण्यासाठी मुद्रेवर स्पर्श करा
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Mobile-First Luxury Card Container (max-width 430px) -->
+  <main id="card-container" class="card-container" role="main">
+
+    <!-- Hero Section: Divine Shloka, Script "शुभविवाह", & Couple Names -->
+    <header id="hero-section" class="hero-section reveal-on-scroll fade-up">
+      <!-- Sacred Auspicious Diya Flame -->
+      <div class="sacred-diya-flame" aria-hidden="true">
+        <span class="diya-glow"></span>
+        <span class="diya-spark">🪔</span>
+      </div>
+
+      <!-- Sacred Ganesha Shloka -->
+      <p class="shloka-heading" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+
+      <!-- Royal Typographic Title -->
+      <div class="invitation-title-group">
+        <p class="title-the">सस्नेह निमंत्रण</p>
+        <h1 class="title-wedding-script" lang="sa">शुभविवाह</h1>
+        <p class="title-celebrations">मंगल सोहळा</p>
+      </div>
+
+      <!-- Elegant Gold Diamond Divider -->
+      <div class="gold-diamond-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond">◆</span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- Couple Names in Marathi Display Serif (with Parents' Names) -->
+      <div id="family-section" class="hero-couple-names">
+        <div class="hero-couple-person">
+          <span class="name-hero groom" lang="sa">चि. गौरव</span>
+          <p class="hero-parent-relation">सौ. सुवर्णा व श्री. कैलास जगताप यांचे चिरंजीव</p>
+        </div>
+
+        <span class="name-hero-and">व</span>
+
+        <div class="hero-couple-person">
+          <span class="name-hero bride" lang="sa">चि. सौ. का. ज्ञानेश्वरी</span>
+          <p class="hero-parent-relation">सौ. संगीता व श्री. तुकाराम धकटोडे यांची सुकन्या</p>
+        </div>
+      </div>
+
+      <!-- Gold Diamond Divider -->
+      <div class="gold-diamond-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond">◆</span>
+        <span class="divider-line"></span>
+      </div>
+    </header>
+
+    <!-- Interactive Scratch-to-Reveal Date Card Section -->
+    <section id="scratch-section" class="scratch-section reveal-on-scroll zoom-in" aria-labelledby="scratch-title">
+      <p class="surprise-eyebrow">एक गोड सरप्राईज</p>
+      <h2 id="scratch-title" class="surprise-title">शुभ दिनांक जतन करा</h2>
+      
+      <!-- Gold Diamond Divider -->
+      <div class="gold-diamond-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond">◆</span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- Scratch Card Component -->
+      <div class="scratch-card-wrapper">
+        <div id="scratch-container" class="scratch-container">
+          
+          <!-- Underlying Hidden Content Revealed upon Scratching -->
+          <div id="scratch-revealed-content" class="scratch-revealed-content">
+            <p class="revealed-day">रविवार</p>
+            <h3 class="revealed-day-num">२१</h3>
+            <p class="revealed-month-year">फेब्रुवारी · २०२७</p>
+            <p class="revealed-location">अमरपूर, ता. शेवगाव, जि. अहिल्यानगर</p>
+          </div>
+
+          <!-- Gold Foil Scratch Canvas Overlay -->
+          <canvas id="scratch-canvas" class="scratch-canvas" aria-label="शुभ दिनांक पाहण्यासाठी स्क्रॅच कार्ड"></canvas>
+
+        </div>
+
+        <!-- Fallback Button for Accessibility & Instant Reveal -->
+        <button type="button" id="scratch-fallback-btn" class="scratch-reveal-btn">
+          दिनांक पाहण्यासाठी येथे स्पर्श करा
+        </button>
+      </div>
+    </section>
+
+    <!-- Live Auspicious Countdown Section -->
+    <section id="countdown-section" class="countdown-section reveal-on-scroll fade-up" aria-labelledby="countdown-heading">
+      <div class="countdown-card-inner">
+        <h2 id="countdown-heading" class="countdown-title">मंगल क्षणांची चाहूल</h2>
+        
+        <!-- Gold Diamond Divider -->
+        <div class="gold-diamond-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamond">◆</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <!-- 4-Unit Grid -->
+        <div class="countdown-grid" role="timer" aria-live="polite">
+          <div class="countdown-cell">
+            <span id="days" class="countdown-digit">००</span>
+            <span class="countdown-label">दिवस</span>
+          </div>
+
+          <div class="countdown-colon" aria-hidden="true">:</div>
+
+          <div class="countdown-cell">
+            <span id="hours" class="countdown-digit">००</span>
+            <span class="countdown-label">तास</span>
+          </div>
+
+          <div class="countdown-colon" aria-hidden="true">:</div>
+
+          <div class="countdown-cell">
+            <span id="minutes" class="countdown-digit">००</span>
+            <span class="countdown-label">मिनिटे</span>
+          </div>
+
+          <div class="countdown-colon" aria-hidden="true">:</div>
+
+          <div class="countdown-cell">
+            <span id="seconds" class="countdown-digit">००</span>
+            <span class="countdown-label">सेकंद</span>
+          </div>
+        </div>
+
+        <p id="countdown-message" class="countdown-message">गौरव आणि ज्ञानेश्वरी यांच्या नवीन आयुष्याच्या शुभ प्रारंभाला उरलेला वेळ</p>
+      </div>
+    </section>
+
+    <!-- Ceremonies Itinerary Section (4 Events: मेहंदी, साखरपुडा, हळद, शुभविवाह) -->
+    <section id="timeline-section" class="timeline-section reveal-on-scroll fade-up" aria-labelledby="timeline-heading">
+      <div class="timeline-header-group">
+        <h2 id="timeline-heading" class="section-heading-serif">कार्यक्रम पत्रिका</h2>
+        
+        <!-- Gold Diamond Divider -->
+        <div class="gold-diamond-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamond">◆</span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <!-- Container where 4 dynamic event cards are rendered by js/main.js -->
+      <div id="events-list" class="events-list">
+        
+        <!-- 1. मेहंदी -->
+        <article class="event-card reveal-on-scroll fade-up" data-event-index="0">
+          <div class="event-date-banner">शुक्रवार, १९ फेब्रुवारी २०२७</div>
+          <h3 class="event-script-title" lang="sa">मेहंदी</h3>
+          <p class="event-time-banner">सायंकाळी ४:०० वाजल्यापासून</p>
+          <div class="event-venue-block">
+            <p class="venue-name">स्वर्णांगण - निवास</p>
+            <p class="venue-address">आदिनाथ वसाहत, राहुरी-फॅक्टरी, ता. राहुरी, जि. अहिल्यानगर, ४१३७०६</p>
+          </div>
+          <p class="event-dress-code">पेहराव: उत्सवी पेस्टल रंग</p>
+          <div class="event-action-pills">
+            <a href="https://maps.app.goo.gl/D3cwtWPB4Sae6sk76" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn-dark">
+              <span class="btn-emoji" aria-hidden="true">📍</span> पत्ता / दिशा
+            </a>
+            <button type="button" class="pill-btn pill-btn-outline btn-calendar" data-event-idx="0">
+              <span class="btn-emoji" aria-hidden="true">📅</span> दिनांक जतन करा
+            </button>
+          </div>
+        </article>
+
+        <!-- 2. साखरपुडा -->
+        <article class="event-card reveal-on-scroll fade-up" data-event-index="1">
+          <div class="event-date-banner">शनिवार, २० फेब्रुवारी २०२७</div>
+          <h3 class="event-script-title" lang="sa">साखरपुडा</h3>
+          <p class="event-time-banner">सायंकाळी ४:०० वाजल्यापासून</p>
+          <div class="event-venue-block">
+            <p class="venue-name">श्री लॉन्स</p>
+            <p class="venue-address">अमरपूर, ता. शेवगाव, जि. अहिल्यानगर ४१४५०५</p>
+          </div>
+          <p class="event-dress-code">पेहराव: आकर्षक सायंकाळचा पोशाख</p>
+          <div class="event-action-pills">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Shree+Lawns%2C+Amarapur%2C+Shevgaon%2C+Maharashtra+414505" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn-dark">
+              <span class="btn-emoji" aria-hidden="true">📍</span> पत्ता / दिशा
+            </a>
+            <button type="button" class="pill-btn pill-btn-outline btn-calendar" data-event-idx="1">
+              <span class="btn-emoji" aria-hidden="true">📅</span> दिनांक जतन करा
+            </button>
+          </div>
+        </article>
+
+        <!-- 3. हळद -->
+        <article class="event-card reveal-on-scroll fade-up" data-event-index="2">
+          <div class="event-date-banner">शनिवार, २० फेब्रुवारी २०२७</div>
+          <h3 class="event-script-title" lang="sa">हळद</h3>
+          <p class="event-time-banner">सायंकाळी ४:०० वाजल्यापासून</p>
+          <div class="event-venue-block">
+            <p class="venue-name">श्री लॉन्स</p>
+            <p class="venue-address">अमरपूर, ता. शेवगाव, जि. अहिल्यानगर ४१४५०५</p>
+          </div>
+          <p class="event-dress-code">पेहराव: पिवळ्या रंगाच्या छटा</p>
+          <div class="event-action-pills">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Shree+Lawns%2C+Amarapur%2C+Shevgaon%2C+Maharashtra+414505" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn-dark">
+              <span class="btn-emoji" aria-hidden="true">📍</span> पत्ता / दिशा
+            </a>
+            <button type="button" class="pill-btn pill-btn-outline btn-calendar" data-event-idx="2">
+              <span class="btn-emoji" aria-hidden="true">📅</span> दिनांक जतन करा
+            </button>
+          </div>
+        </article>
+
+        <!-- 4. शुभविवाह -->
+        <article class="event-card highlight-event-card reveal-on-scroll fade-up" data-event-index="3">
+          <div class="event-date-banner">रविवार, २१ फेब्रुवारी २०२७</div>
+          <h3 class="event-script-title" lang="sa">शुभविवाह</h3>
+          <p class="event-time-banner">दुपारी १:३० वाजल्यापासून</p>
+          <div class="event-venue-block">
+            <p class="venue-name">श्री लॉन्स</p>
+            <p class="venue-address">अमरपूर, ता. शेवगाव, जि. अहिल्यानगर ४१४५०५</p>
+          </div>
+          <p class="event-dress-code">पेहराव: पारंपरिक शाही भारतीय पोशाख</p>
+          <div class="event-action-pills">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Shree+Lawns%2C+Amarapur%2C+Shevgaon%2C+Maharashtra+414505" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn-dark">
+              <span class="btn-emoji" aria-hidden="true">📍</span> पत्ता / दिशा
+            </a>
+            <button type="button" class="pill-btn pill-btn-outline btn-calendar" data-event-idx="3">
+              <span class="btn-emoji" aria-hidden="true">📅</span> दिनांक जतन करा
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Polaroid Couple Photo Gallery Section ("मोहक क्षण") -->
+    <section id="gallery-section" class="gallery-section reveal-on-scroll fade-up" aria-labelledby="gallery-heading">
+      <div class="gallery-header-group">
+        <h2 id="gallery-heading" class="gallery-title">मोहक क्षण</h2>
+        
+        <!-- Gold Diamond Divider -->
+        <div class="gold-diamond-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamond">◆</span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <!-- Polaroid Carousel / Slider Container with Next & Previous Controls -->
+      <div class="polaroid-carousel-wrap">
+        <button type="button" class="gallery-nav-btn prev-btn" id="gallery-prev-btn" aria-label="मागील छायाचित्र">‹</button>
+        <button type="button" class="gallery-nav-btn next-btn" id="gallery-next-btn" aria-label="पुढील छायाचित्र">›</button>
+
+        <div id="polaroid-carousel" class="polaroid-carousel">
+          <div id="polaroid-track" class="polaroid-track">
+            
+            <!-- Polaroid 1 -->
+            <div class="polaroid-item active" data-index="0">
+              <div class="polaroid-frame tilt-left">
+                <div class="polaroid-photo-box">
+                  <img src="assets1/couple-1.jpg" alt="गौरव व ज्ञानेश्वरी आनंदमयी क्षण" class="polaroid-img" loading="lazy">
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 2 -->
+            <div class="polaroid-item" data-index="1">
+              <div class="polaroid-frame tilt-right">
+                <div class="polaroid-photo-box">
+                  <img src="assets1/couple-2.jpg" alt="पावन बंधन व मेहंदी सोहळा" class="polaroid-img" loading="lazy">
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 3 -->
+            <div class="polaroid-item" data-index="2">
+              <div class="polaroid-frame tilt-left">
+                <div class="polaroid-photo-box">
+                  <img src="assets1/couple-3.jpg" alt="शाही विवाह छायाचित्र" class="polaroid-img" loading="lazy">
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Dot Navigation Indicators -->
+        <div id="gallery-dots" class="gallery-dots" role="tablist" aria-label="छायाचित्र दालन नॅव्हिगेशन">
+          <button type="button" class="gallery-dot active" data-slide="0" aria-label="छायाचित्र १"></button>
+          <button type="button" class="gallery-dot" data-slide="1" aria-label="छायाचित्र २"></button>
+          <button type="button" class="gallery-dot" data-slide="2" aria-label="छायाचित्र ३"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blessings & Warm Wishes Closing Section -->
+    <section id="closing-section" class="closing-section reveal-on-scroll fade-up" aria-labelledby="blessings-heading">
+      <div class="closing-content-inner">
+        
+        <p class="rsvp-eyebrow">स्नेहपूर्वक निमंत्रक</p>
+        <h2 id="blessings-heading" class="rsvp-title">शुभाशीर्वादाची अपेक्षा</h2>
+        
+        <!-- Gold Diamond Divider -->
+        <div class="gold-diamond-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamond">◆</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="rsvp-reply-by">आपली स्नेहपूर्ण उपस्थिती व शुभाशीर्वाद हाच आमचा खरा आनंद आहे</p>
+
+        <!-- Interactive Flower Shower Blessing Feature -->
+        <!--
+        <div class="blessings-interactive-card">
+          <div class="blessing-badge-top">|| शुभाशीर्वादाची पुष्पवृष्टी ||</div>
+          <h3 class="blessing-card-title">गौरव व ज्ञानेश्वरी यांना आशीर्वाद द्या</h3>
+          <p class="blessing-card-desc">वधू-वरांवर आपले प्रेम, शुभाशीर्वाद आणि मंगल पुष्पवृष्टी करा.</p>
+          
+          <button id="bless-couple-btn" class="btn-bless-couple" type="button" aria-label="गौरव आणि ज्ञानेश्वरीवर पुष्पवृष्टी करण्यासाठी स्पर्श करा">
+            <span class="bless-btn-icon" aria-hidden="true">🌸</span>
+            <span class="bless-btn-text">शुभाशीर्वाद व पुष्पवृष्टी</span>
+            <span class="bless-btn-icon" aria-hidden="true">✨</span>
+          </button>
+
+          <div class="blessing-counter-pill" id="blessing-counter-pill">
+            <span class="counter-sparkle" aria-hidden="true">🙏</span>
+            <span>आतापर्यंत </span><strong id="blessing-count">१०८</strong><span> स्नेह्यांनी वधू-वरांना शुभाशीर्वाद दिले आहेत</span>
+          </div>
+
+          <div id="blessing-toast" class="blessing-toast" role="status" aria-live="polite">
+            <span class="toast-icon">✨</span>
+            <span class="toast-text">गौरव आणि ज्ञानेश्वरीवर आपले मनःपूर्वक शुभाशीर्वाद अर्पण झाले आहेत! धन्यवाद!</span>
+            <span class="toast-icon">🙏</span>
+          </div>
+        </div>
+        -->
+
+        <!-- Quick Celebration Actions (WhatsApp, Calendar, Map) -->
+        <div class="celebration-actions-row">
+          <!-- WhatsApp Share Button -->
+          <a id="whatsapp-share-btn" class="action-btn action-whatsapp" target="_blank" rel="noopener noreferrer" 
+             href="https://api.whatsapp.com/send?text=%E0%A5%A5%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6%E0%A4%BE%E0%A4%AF%20%E0%A4%A8%E0%A4%AE%E0%A4%83%20%E0%A5%A5%0A%E0%A4%9A%E0%A4%BF.%20%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A4%B5%20%E0%A4%B5%20%E0%A4%9A%E0%A4%BF.%20%E0%A4%B8%E0%A5%8C.%20%E0%A4%95%E0%A4%BE.%20%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%80%20%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20%E0%A4%B8%E0%A5%8B%E0%A4%B9%E0%A4%B3%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9A%E0%A5%87%20%E0%A4%B8%E0%A4%B9%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%20%E0%A4%B8%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%20%E0%A4%A8%E0%A4%BF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A3!%0A%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A4%BE%E0%A4%82%E0%A4%95%3A%20%E0%A4%B0%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%2C%20%E0%A5%A8%E0%A5%A7%20%E0%A4%AB%E0%A5%87%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A5%A8%E0%A5%A6%E0%A5%A8%E0%A5%AD%20%C2%B7%20%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A5%A7%3A%E0%A5%A9%E0%A5%A6%20%E0%A4%B5%E0%A4%BE.%0A%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%B3%3A%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%B2%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%B8%2C%20%E0%A4%85%E0%A4%AE%E0%A4%B0%E0%A4%AA%E0%A5%82%E0%A4%B0%2C%20%E0%A4%B6%E0%A5%87%E0%A4%B5%E0%A4%97%E0%A4%BE%E0%A4%B5"
+             aria-label="व्हॉट्सअॅपवर निमंत्रण शेअर करा">
+            <span class="action-icon" aria-hidden="true">💬</span>
+            <span>व्हॉट्सअॅपवर शेअर करा</span>
+          </a>
+
+          <!-- Google Calendar Add Event -->
+          <a id="calendar-add-btn" class="action-btn action-calendar" target="_blank" rel="noopener noreferrer"
+             href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9+%E0%A4%B8%E0%A5%8B%E0%A4%B9%E0%A4%B3%E0%A4%BE%3A+%E0%A4%97%E0%A5%8C%E0%A4%B0%E0%A4%B5+%E0%A4%B5+%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%80&dates=20270221T080000Z/20270221T130000Z&details=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%B2%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%B8%2C+%E0%A4%85%E0%A4%AE%E0%A4%B0%E0%A4%AA%E0%A5%82%E0%A4%B0%2C+%E0%A4%B6%E0%A5%87%E0%A4%B5%E0%A4%97%E0%A4%BE%E0%A4%B5&location=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%B2%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%B8%2C+%E0%A4%85%E0%A4%AE%E0%A4%B0%E0%A4%AA%E0%A5%82%E0%A4%B0%2C+%E0%A4%B6%E0%A5%87%E0%A4%B5%E0%A4%97%E0%A4%BE%E0%A4%B5"
+             aria-label="गुगल कॅलेंडरमध्ये सोहळा जतन करा">
+            <span class="action-icon" aria-hidden="true">📅</span>
+            <span>कॅलेंडरमध्ये जतन करा</span>
+          </a>
+
+          <!-- Google Maps Directions -->
+          <a id="map-directions-btn" class="action-btn action-map" target="_blank" rel="noopener noreferrer"
+             href="https://maps.app.goo.gl/gVDaQR7MdFeU3Zi97"
+             aria-label="गुगल मॅप्सवर विवाह स्थळाचा पत्ता पहा">
+            <span class="action-icon" aria-hidden="true">📍</span>
+            <span>पत्ता पहा</span>
+          </a>
+        </div>
+
+        <!-- Groom's Family Contact Buttons for Directions & Assistance -->
+        <div class="rsvp-contacts-grid">
+          <p class="contacts-group-heading">वर पक्ष (संपर्क)</p>
+          <div class="contact-card">
+            <strong class="contact-name">श्री. कैलास जगताप</strong>
+            <a href="tel:+919404783853" class="btn-tel-pill" aria-label="श्री. कैलास जगताप यांना +91 94047 83853 वर कॉल करा">
+              <span class="tel-icon" aria-hidden="true">📞</span> +91 94047 83853
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <strong class="contact-name">श्री. संकेत जगताप</strong>
+            <a href="tel:+919665756603" class="btn-tel-pill" aria-label="श्री. संकेत जगताप यांना +91 96657 56603 वर कॉल करा">
+              <span class="tel-icon" aria-hidden="true">📞</span> +91 96657 56603
+            </a>
+          </div>
+        </div>
+
+        <!-- Gold Diamond Divider -->
+        <div class="gold-diamond-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamond">◆</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <!-- Heartfelt Quote -->
+        <p class="blessing-quote">आपल्या शुभाशीर्वादाने आमचा हा मंगल दिन परिपूर्ण होईल.</p>
+
+        <!-- Couple Script Names -->
+        <p class="closing-script-names" lang="sa">गौरव <span class="script-amp">व</span> ज्ञानेश्वरी</p>
+
+        <!-- Wedding Hashtag -->
+        <p class="wedding-hashtag">#गौरवज्ञानेश्वरीविवाह</p>
+
+        <!-- Closing Blessing -->
+        <p class="crafted-brand">गौरव आणि ज्ञानेश्वरी यांच्यासाठी स्नेहाने साकारलेले</p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Application Scripts -->
+  <script src="js/wedding-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
