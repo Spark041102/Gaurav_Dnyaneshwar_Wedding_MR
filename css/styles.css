@@ -420,9 +420,12 @@ body.envelope-opened .scroll-prompt-pill {
   box-shadow: 0 35px 85px rgba(0, 0, 0, 0.85), 0 0 45px rgba(197, 160, 89, 0.3);
   border: 2px solid var(--color-gold);
   overflow: visible;
-  perspective: 1200px;
-  transform-style: preserve-3d;
-  transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.8s ease;
+  transform-style: flat;
+  transition: transform 1.05s cubic-bezier(0.2, 0.95, 0.3, 1), opacity 0.8s ease;
+}
+
+.envelope-card-base.card-extracting {
+  transform: translateY(15%);
 }
 
 /* 1. Pocket Interior Back Lining (Revealed when flap opens) */
@@ -447,17 +450,17 @@ body.envelope-opened .scroll-prompt-pill {
 /* 2. Sliding Invitation Card Insert (Tucked inside, physically slides UP on open) */
 .envelope-card-insert {
   position: absolute;
-  top: 10px;
+  top: 16px;
   left: 10px;
   right: 10px;
-  height: 94%;
+  height: 88%;
   background-color: #FDFBF7;
   background-image: url('../assets1/chameli-paper.jpg');
   background-size: cover;
   background-position: center;
   border-radius: 12px;
   border: 1.5px solid var(--color-gold);
-  z-index: 2;
+  z-index: 3;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -483,8 +486,8 @@ body.envelope-opened .scroll-prompt-pill {
 
 .envelope-card-insert.card-extracted {
   opacity: 1;
-  transform: translateY(-41%) scale(1.01);
-  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.55), 0 0 30px rgba(197, 160, 89, 0.35);
+  transform: translateY(-27%) scale(1);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45), 0 0 24px rgba(197, 160, 89, 0.3);
 }
 
 .insert-diya {
@@ -708,18 +711,19 @@ body.envelope-opened .scroll-prompt-pill {
   z-index: 6;
   transform-origin: top center;
   transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  transform: perspective(1200px) rotateX(0deg);
   transition: transform 0.95s cubic-bezier(0.16, 1, 0.3, 1);
-  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.35));
 }
 
 .envelope-flap.flap-open {
-  transform: rotateX(178deg);
+  transform: perspective(1200px) rotateX(176deg);
   z-index: 1;
 }
 
 /* Pocket Dissolve & Sink down */
 .envelope-card-base.pocket-dissolve {
-  transform: translateY(60px);
+  transform: translateY(55px);
   opacity: 0;
   transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.85s ease;
 }
@@ -743,6 +747,7 @@ body.envelope-opened .scroll-prompt-pill {
   background-size: cover;
   background-position: center top;
   border-top: 2px solid var(--color-gold);
+  transform: rotateX(0deg);
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   z-index: 2;

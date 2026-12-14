@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 1. Play background soundtrack synchronously on user gesture
     if (weddingAudio) {
-      weddingAudio.volume = 0.65;
+      weddingAudio.volume = 0.45;
       const playPromise = weddingAudio.play();
       if (playPromise !== undefined) {
         playPromise
@@ -92,6 +92,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 4. Stage 2 (T = 380ms): Invitation card physically slides UP out of envelope pocket
     setTimeout(() => {
+      if (envelopeCardBase) {
+        envelopeCardBase.classList.add('card-extracting');
+      }
       if (envelopeCardInsert) {
         envelopeCardInsert.classList.add('card-extracted');
       }
@@ -176,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
   updateMusicToggleUI(false);
 
   if (weddingAudio) {
-    weddingAudio.volume = 0.65;
+    weddingAudio.volume = 0.45;
     weddingAudio.addEventListener('play', () => updateMusicToggleUI(true));
     weddingAudio.addEventListener('pause', () => updateMusicToggleUI(false));
     weddingAudio.addEventListener('ended', () => updateMusicToggleUI(false));
