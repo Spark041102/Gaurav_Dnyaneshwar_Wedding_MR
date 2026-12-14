@@ -10,8 +10,8 @@ const weddingData = {
     groomFirstName: 'गौरव',
     bride: 'ज्ञानेश्वरी धकटोडे',
     brideFirstName: 'ज्ञानेश्वरी',
-    groomParents: 'सौ. सुवर्णा व श्री. कैलास जगताप',
-    brideParents: 'सौ. संगीता व श्री. तुकाराम धकटोडे',
+    groomParents: 'सौ. सुवर्णा व श्री. कैलास शहाजी जगताप',
+    brideParents: 'सौ. संगीता व श्री. तुकाराम भानुदास धकटोडे',
     monogram: 'गौ·ज्ञा'
   },
 

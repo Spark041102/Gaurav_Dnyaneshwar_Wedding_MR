@@ -1924,7 +1924,7 @@ body.envelope-opened .scroll-prompt-pill {
 /* Quick Celebration Action Buttons (WhatsApp, Calendar, Map) */
 .celebration-actions-row {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 10px;
