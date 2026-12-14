@@ -1595,7 +1595,7 @@ body.envelope-opened .scroll-prompt-pill {
 .closing-section {
   position: relative;
   z-index: 2;
-  padding: 16px 20px 40px 20px;
+  padding: 16px 20px 90px 20px;
   text-align: center;
 }
 
@@ -1929,6 +1929,10 @@ body.envelope-opened .scroll-prompt-pill {
   justify-content: center;
   gap: 10px;
   margin: 16px 0 24px 0;
+}
+
+.celebration-actions-end {
+  margin: 20px 0 4px 0;
 }
 .action-btn {
   display: inline-flex;
