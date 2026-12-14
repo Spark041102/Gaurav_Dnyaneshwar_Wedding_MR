@@ -45,13 +45,13 @@
   --wine-gradient: linear-gradient(145deg, #531D28 0%, #381119 100%);
   --wine-gradient-soft: linear-gradient(135deg, rgba(83, 29, 40, 0.92) 0%, rgba(56, 17, 25, 0.95) 100%);
 
-  /* Typography - Best-Suited Marathi Devanagari Font Pairing */
-  --font-heading: 'Rozha One', 'Noto Serif Devanagari', Georgia, serif;
+  /* Typography - Soft, Non-Bold Marathi Devanagari Font Pairing */
+  --font-heading: 'Noto Serif Devanagari', 'Tiro Devanagari Marathi', Georgia, serif;
   --font-subheading: 'Noto Serif Devanagari', 'Tiro Devanagari Marathi', Georgia, serif;
   --font-script: 'Amita', 'Tiro Devanagari Marathi', cursive;
   --font-body: 'Tiro Devanagari Marathi', 'Noto Serif Devanagari', Georgia, serif;
   --font-sans: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-devanagari: 'Rozha One', 'Noto Serif Devanagari', serif;
+  --font-devanagari: 'Noto Serif Devanagari', 'Tiro Devanagari Marathi', serif;
 
   /* Shadows */
   --shadow-card: 0 25px 65px -12px rgba(0, 0, 0, 0.75), 0 10px 25px rgba(0, 0, 0, 0.35);
@@ -648,7 +648,7 @@ body.envelope-opened .scroll-prompt-pill {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 38px 18px 46px 18px;
+  padding: 62px 18px 44px 18px;
   box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 6px rgba(255, 255, 255, 0.6);
   pointer-events: none;
 }
@@ -668,7 +668,7 @@ body.envelope-opened .scroll-prompt-pill {
   text-transform: uppercase;
   color: var(--color-gold-dark);
   font-weight: 600;
-  margin-top: 18px;
+  margin-top: 26px;
   margin-bottom: 8px;
   line-height: 1.2;
 }
@@ -1704,6 +1704,15 @@ body.envelope-opened .scroll-prompt-pill {
   color: #FFF;
 }
 
+.tel-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #4ADE80;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
 .blessing-quote {
   font-family: var(--font-body);
   font-style: italic;
@@ -1990,11 +1999,18 @@ html[lang="mr"] body {
   line-height: 1.65;
 }
 
+html[lang="mr"] h1,
+html[lang="mr"] h2,
+html[lang="mr"] h3,
+html[lang="mr"] strong,
 html[lang="mr"] .scroll-prompt-pill,
 html[lang="mr"] .envelope-pretitle,
 html[lang="mr"] .envelope-prompt-pill,
+html[lang="mr"] .insert-shloka,
 html[lang="mr"] .insert-sub,
 html[lang="mr"] .insert-ceremony,
+html[lang="mr"] .insert-p-name,
+html[lang="mr"] .insert-amp-badge,
 html[lang="mr"] .insert-detail-text,
 html[lang="mr"] .insert-footer-blessing,
 html[lang="mr"] .shloka-heading,
@@ -2004,47 +2020,60 @@ html[lang="mr"] .name-hero,
 html[lang="mr"] .surprise-eyebrow,
 html[lang="mr"] .surprise-title,
 html[lang="mr"] .revealed-day,
+html[lang="mr"] .revealed-day-num,
 html[lang="mr"] .revealed-month-year,
 html[lang="mr"] .scratch-reveal-btn,
 html[lang="mr"] .countdown-title,
+html[lang="mr"] .countdown-digit,
 html[lang="mr"] .countdown-label,
 html[lang="mr"] .section-heading-serif,
 html[lang="mr"] .event-date-banner,
+html[lang="mr"] .event-script-title,
 html[lang="mr"] .event-time-banner,
+html[lang="mr"] .venue-name,
 html[lang="mr"] .pill-btn,
 html[lang="mr"] .gallery-title,
+html[lang="mr"] .polaroid-caption,
 html[lang="mr"] .rsvp-eyebrow,
 html[lang="mr"] .rsvp-title,
 html[lang="mr"] .contacts-group-heading,
 html[lang="mr"] .contact-title,
+html[lang="mr"] .contact-name,
+html[lang="mr"] .btn-tel-pill,
+html[lang="mr"] .action-btn,
+html[lang="mr"] .closing-script-names,
 html[lang="mr"] .wedding-hashtag,
 html[lang="mr"] .crafted-brand,
 html[lang="mr"] .blessing-badge-top,
+html[lang="mr"] .blessing-card-title,
 html[lang="mr"] .btn-bless-couple {
   letter-spacing: 0.01em;
+  font-weight: 400;
 }
 
 html[lang="mr"] .seal-monogram-text {
   font-family: var(--font-subheading);
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 0;
 }
 
 html[lang="mr"] .insert-title {
   font-size: 1.95rem;
+  font-weight: 400;
   line-height: 1.35;
 }
 
 html[lang="mr"] .insert-name-line {
   font-family: var(--font-script);
   font-size: 1.15rem;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.35;
 }
 
 html[lang="mr"] .envelope-couple-script {
   font-size: 1.95rem;
+  font-weight: 400;
   line-height: 1.35;
 }
 
@@ -2062,6 +2091,7 @@ html[lang="mr"] .title-celebrations {
 
 html[lang="mr"] .title-wedding-script {
   font-size: 3.35rem;
+  font-weight: 400;
   line-height: 1.35;
   margin: 4px 0;
 }
@@ -2069,7 +2099,7 @@ html[lang="mr"] .title-wedding-script {
 html[lang="mr"] .name-hero {
   font-family: var(--font-script);
   font-size: clamp(1.65rem, 5.8vw, 2.1rem);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.4;
 }
 

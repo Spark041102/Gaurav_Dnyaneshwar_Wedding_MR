@@ -58,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 1. Play background soundtrack synchronously on user gesture
     if (weddingAudio) {
+      weddingAudio.volume = 0.65;
       const playPromise = weddingAudio.play();
       if (playPromise !== undefined) {
         playPromise
@@ -175,6 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
   updateMusicToggleUI(false);
 
   if (weddingAudio) {
+    weddingAudio.volume = 0.65;
     weddingAudio.addEventListener('play', () => updateMusicToggleUI(true));
     weddingAudio.addEventListener('pause', () => updateMusicToggleUI(false));
     weddingAudio.addEventListener('ended', () => updateMusicToggleUI(false));
@@ -283,7 +285,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Prompt Text on foil
       ctx.fillStyle = '#422B10';
-      ctx.font = '600 13px "Noto Sans Devanagari", "Noto Serif Devanagari", sans-serif';
+      ctx.font = '400 13px "Noto Sans Devanagari", "Noto Serif Devanagari", sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('✦ पाहण्यासाठी स्क्रॅच करा ✦', width / 2, height / 2);
@@ -469,8 +471,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `सोहळा: ${event.title}\n` +
       `दिनांक व वेळ: ${event.date} · ${event.time}\n` +
       `स्थळ: ${event.venue}\n` +
-      `पत्ता: ${event.address || event.location}\n` +
-      `पेहराव: ${event.dressCode}\n\n` +
+      `पत्ता: ${event.address || event.location}\n\n` +
       `आपली स्नेहपूर्ण उपस्थिती व शुभाशीर्वाद प्रार्थनीय आहेत!\n` +
       `— गौरव व ज्ञानेश्वरी`
     );
@@ -497,7 +498,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `DTSTART:${startUTC}`,
       `DTEND:${endUTC}`,
       `SUMMARY:गौरव व ज्ञानेश्वरी शुभविवाह: ${event.title}`,
-      `DESCRIPTION:${event.title} - ${event.venue}. पेहराव: ${event.dressCode}. आपली स्नेहपूर्ण उपस्थिती प्रार्थनीय आहे.`,
+      `DESCRIPTION:${event.title} - ${event.venue}. आपली स्नेहपूर्ण उपस्थिती प्रार्थनीय आहे.`,
       `LOCATION:${event.venue}, ${event.address || event.location}`,
       'STATUS:CONFIRMED',
       'END:VEVENT',
@@ -552,7 +553,6 @@ document.addEventListener('DOMContentLoaded', () => {
           <p class="venue-name">${event.venue}</p>
           ${event.address ? `<p class="venue-address">${event.address}</p>` : ''}
         </div>
-        <p class="event-dress-code">पेहराव: ${event.dressCode}</p>
         <div class="event-action-pills">
           <a href="${event.mapUrl}" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn-dark" aria-label="${event.venue} येथे जाण्यासाठी पत्ता">
             <span class="btn-emoji" aria-hidden="true">📍</span> पत्ता / दिशा
@@ -591,7 +591,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!contactsGrid || !contacts || !contacts.length) return;
 
     contactsGrid.innerHTML = `
-      <p class="contacts-group-heading">वर पक्ष (संपर्क)</p>
+      <p class="contacts-group-heading">वर पक्ष संपर्क</p>
       ${contacts.map(c => {
         const cleanPhone = (c.phone || '').replace(/\s+/g, '');
         const displayName = c.name || '';
@@ -599,7 +599,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="contact-card">
             <strong class="contact-name">${displayName}</strong>
             <a href="tel:${cleanPhone}" class="btn-tel-pill" aria-label="${displayName} यांना ${c.phone} वर कॉल करा">
-              <span class="tel-icon" aria-hidden="true">📞</span> ${c.phone}
+              <span class="tel-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg></span> ${c.phone}
             </a>
           </div>
         `;
@@ -1089,7 +1089,7 @@ document.addEventListener('DOMContentLoaded', () => {
         `॥ श्री गणेशाय नमः ॥\n\n` +
         `श्री गणेशाच्या कृपाशीर्वादाने, चि. गौरव व चि. सौ. का. ज्ञानेश्वरी यांच्या शुभविवाह सोहळ्याचे आपणास सहपरिवार सस्नेह निमंत्रण!\n\n` +
         `📅 रविवार, २१ फेब्रुवारी २०२७ · दुपारी १:३० वाजता\n` +
-        `📍 श्री लॉन्स, अमरपूर, ता. शेवगाव, जि. अहिल्यानगर\n` +
+        `📍 श्री लॉन्स, अमरापुर, ता. शेवगाव, जि. अहिल्यानगर\n` +
         `🗺️ नकाशा / पत्ता: ${venueMapUrl}\n\n` +
         `✨ डिजिटल लग्नपत्रिका पाहण्यासाठी येथे क्लिक करा:\n${siteUrl}\n\n` +
         `#गौरवज्ञानेश्वरीविवाह`
@@ -1101,11 +1101,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const title = encodeURIComponent("शुभविवाह सोहळा: गौरव व ज्ञानेश्वरी");
       const details = encodeURIComponent(
         "चि. गौरव व चि. सौ. का. ज्ञानेश्वरी यांचा शुभविवाह सोहळा\n" +
-        "स्थळ: श्री लॉन्स, अमरपूर, ता. शेवगाव, जि. अहिल्यानगर\n" +
+        "स्थळ: श्री लॉन्स, अमरापुर, ता. शेवगाव, जि. अहिल्यानगर\n" +
         "नकाशा: " + venueMapUrl + "\n\n" +
         "डिजिटल पत्रिका: " + siteUrl
       );
-      const location = encodeURIComponent("श्री लॉन्स, अमरपूर, ता. शेवगाव, जि. अहिल्यानगर ४१४५०५");
+      const location = encodeURIComponent("श्री लॉन्स, अमरापुर, ता. शेवगाव, जि. अहिल्यानगर ४१४५०५");
       calendarBtn.href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=20270221T080000Z/20270221T130000Z&details=${details}&location=${location}`;
     }
 
